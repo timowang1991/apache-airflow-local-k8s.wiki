@@ -5,7 +5,9 @@
 
 ## Macbook
 * [docker](https://docs.docker.com/desktop/mac/install/)
-  * need to enable 
+  * need to enable kubernetes
+
+<br/><br/>
 
 # How to run
 ### Use your local k8s context
