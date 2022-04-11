@@ -8,6 +8,8 @@
 ## Macbook
 * [docker](https://docs.docker.com/desktop/mac/install/)
   * need to enable kubernetes
+* [helm](https://helm.sh/docs/intro/install)
+  * `brew install helm`
 
 <br/><br/>
 
