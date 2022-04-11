@@ -19,7 +19,7 @@ kubectl config use-context docker-desktop
 kubectl config use-context minikube
 ```
 
-<br/>
+<br/><br/>
 
 ### [apache airflow helm start](https://airflow.apache.org/docs/helm-chart/stable/index.html#installing-the-chart)
 
@@ -35,7 +35,7 @@ kubectl get deployments -n airflow
 kubectl get services -n airflow
 ```
 
-<br/>
+<br/><br/>
 
 ### Connect to airflow web server
 
@@ -53,6 +53,8 @@ ssh -N -p 22 ${VM_HOST} -L 127.0.0.1:8080:$(ssh ${VM_HOST} "minikube ip"):30080
 ```
 
 * open browser at http://localhost:8080
+
+<br/><br/>
 
 #### On Macbook
 
