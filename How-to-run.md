@@ -10,7 +10,7 @@
 <br/><br/>
 
 # How to run
-### Use your local k8s context
+### switch to your local k8s context
 ```shell
 # mac
 kubectl config use-context docker-desktop
@@ -18,6 +18,8 @@ kubectl config use-context docker-desktop
 # linux minikube
 kubectl config use-context minikube
 ```
+
+<br/>
 
 ### [apache airflow helm start](https://airflow.apache.org/docs/helm-chart/stable/index.html#installing-the-chart)
 
@@ -32,6 +34,8 @@ helm upgrade --install airflow apache-airflow/airflow --namespace airflow --crea
 kubectl get deployments -n airflow
 kubectl get services -n airflow
 ```
+
+<br/>
 
 ### Connect to airflow web server
 
