@@ -16,6 +16,8 @@
 
 # How to run
 
+* git clone this repository
+
 ## Running Airflow on a Remote Linux
 
 * ssh into your linux terminal
