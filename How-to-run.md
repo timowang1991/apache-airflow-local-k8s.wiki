@@ -16,7 +16,7 @@
 
 # How to run
 
-## Linux
+## Running Airflow on a Remote Linux
 
 * ssh into your linux terminal
 ```
@@ -38,7 +38,7 @@ export VM_HOST=<your-vm-host>
 
 <br/>
 
-## Macbook
+## Running Airflow on your Macbook
 
 * open a macbook terminal
 ```
