@@ -20,17 +20,17 @@
 
 ## Running Airflow on a Remote Linux
 
-* ssh into your linux terminal
+* ssh into your linux terminal and execute
 ```
 ./development-scripts/1-minikube-mount.sh
 ```
 
-* ssh into your linux on another terminal
+* ssh into your linux on another terminal and execute
 ```
 ./development-scripts/2-deploy-helm-airflow.sh
 ```
 
-* execute the following on your macbook
+* execute the following on your macbook terminal
 ```
 export VM_HOST=<your-vm-host>
 ./development-scripts/3-ssh-tunneling.sh
@@ -42,14 +42,10 @@ export VM_HOST=<your-vm-host>
 
 ## Running Airflow on your Macbook
 
-* open a macbook terminal
+* open a macbook terminal and execute
 ```
 ./development-scripts/2-deploy-helm-airflow.sh
-```
-
-* open another terminal
-```
-development-scripts/3-port-forward.sh
+./development-scripts/3-port-forward.sh
 ```
 
 * open browser at http://localhost:8080
